@@ -1,0 +1,23 @@
+# Paul Francis
+
+## Bio
+Paul Francis is a Software Engineer based in Calabar, Nigeria. He specializes in building fast, SEO-optimized, and scalable web applications using Next.js, TypeScript, and modern web technologies. He helps founders bring ideas to life.
+
+## Skills
+- **Languages:** TypeScript, JavaScript, SQL
+- **Frameworks:** Next.js, React, React Native
+- **Backend:** Convex, Clerk, Firebase, Node.js, SQL, Postgres, Supabase
+- **Styling:** TailwindCSS, Shadcn UI
+- **Tools:** Git, Docker, Figma
+
+## Experience
+- **Circo Digital Academy:** Built a comprehensive ed-tech platform with video calls, streaming, and payments.
+- **Rehabify Health:** Led development of a physiotherapy platform connecting patients with professionals.
+- **Screenlify:** Currently building a digital signage and advertising platform.
+
+## Contact
+- **Email:** paul@paulfranciz.com
+- **Website:** https://www.paulfranciz.com
+- **GitHub:** https://github.com/paulfranciz
+- **LinkedIn:** https://www.linkedin.com/in/paulfranciz
+- **Twitter/X:** https://x.com/Paul_Franciz

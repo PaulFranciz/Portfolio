@@ -4,7 +4,7 @@ import { HomeIcon, BookOpenIcon } from "lucide-react";
 export const DATA = {
   name: "Paul Francis",
   initials: "PF",
-  url: "https://paulfrancis.vercel.app",
+  url: "https://www.paulfranciz.com",
   location: "Calabar, Cross River State",
   locationLink: "https://maps.app.goo.gl/BgGw4aVoYwKjutUX6",
   description:
@@ -32,7 +32,7 @@ export const DATA = {
     { href: "/blog", icon: BookOpenIcon, label: "Blog" },
   ],
   contact: {
-    email: "pauledet339@gmail.com",
+    email: "paul@paulfranciz.com",
     tel: "+2347061188005",
     social: {
       GitHub: {

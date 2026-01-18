@@ -20,6 +20,20 @@ export const metadata: Metadata = {
     template: `%s | ${DATA.name}`,
   },
   description: DATA.description,
+  keywords: [
+    "Paul Francis",
+    "Software Engineer",
+    "Full Stack Developer",
+    "Next.js Developer",
+    "React Developer",
+    "TypeScript",
+    "Nigeria",
+    "Calabar",
+    "Web Development",
+    "Portfolio",
+  ],
+  authors: [{ name: DATA.name, url: DATA.url }],
+  creator: DATA.name,
   openGraph: {
     title: `${DATA.name}`,
     description: DATA.description,
@@ -27,6 +41,14 @@ export const metadata: Metadata = {
     siteName: `${DATA.name}`,
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: DATA.avatarUrl,
+        width: 1200,
+        height: 630,
+        alt: DATA.name,
+      },
+    ],
   },
   robots: {
     index: true,
@@ -42,6 +64,8 @@ export const metadata: Metadata = {
   twitter: {
     title: `${DATA.name}`,
     card: "summary_large_image",
+    creator: "@Paul_Franciz",
+    images: [DATA.avatarUrl],
   },
   verification: {
     google: "",
@@ -54,6 +78,24 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: DATA.name,
+    url: DATA.url,
+    image: `${DATA.url}${DATA.avatarUrl}`,
+    sameAs: [
+      DATA.contact.social.X.url,
+      DATA.contact.social.GitHub.url,
+      DATA.contact.social.LinkedIn.url,
+    ],
+    jobTitle: "Software Engineer",
+    worksFor: {
+      "@type": "Organization",
+      name: "Freelance",
+    },
+  };
+
   return (
     <html lang="en" suppressHydrationWarning>
       <body
@@ -62,6 +104,10 @@ export default function RootLayout({
           fontSans.variable
         )}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <ThemeProvider attribute="class" defaultTheme="dark">
           <TooltipProvider delayDuration={0}>
             {children}

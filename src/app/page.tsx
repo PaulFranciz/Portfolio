@@ -8,6 +8,8 @@ import { Badge } from "@/components/ui/badge";
 import { DATA } from "@/data/resume";
 import Link from "next/link";
 import Markdown from "react-markdown";
+import CalButton from "@/components/cal-button";
+import LinkPreview from "@/components/link-preview";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -161,15 +163,16 @@ export default function Page() {
                   Beyond Projects
                 </div>
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-sans">
-                  I like building things
+                  &ldquo;Great ads don&apos;t interrupt—they captivate.&rdquo;
                 </h2>
                 <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed font-pally">
-                  As a software developer,{" "}
-                  I thrive on collaboration and community engagement.
-                  I am passionate about contributing to open-source projects,
-                  sharing knowledge through mentorship and workshops,
-                  and volunteering to empower others in tech.
-                  My focus is on building meaningful connections and fostering innovation through collective growth.
+                  Beyond code, I&apos;m also a{" "}
+                  <LinkPreview
+                    href="https://media.paulfranciz.com/"
+                    className="inline-flex items-center px-3 py-1 text-sm font-medium bg-[#f5f5dc] dark:bg-[#e8e4d4] text-zinc-900 rounded-full hover:bg-[#eaeacc] dark:hover:bg-[#dcd8c8] transition-all duration-300"
+                  >
+                    Creative Media Buyer
+                  </LinkPreview>
                 </p>
               </div>
             </div>
@@ -198,29 +201,35 @@ export default function Page() {
       <section id="contact">
         <div className="grid items-center justify-center gap-4 px-4 text-center md:px-6 w-full py-12">
           <BlurFade delay={BLUR_FADE_DELAY * 16}>
-            <div className="space-y-3">
+            <div className="space-y-6">
               <div className="inline-block rounded-lg bg-foreground text-background px-3 py-1 text-sm font-pally">
                 Contact
               </div>
               <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-sans">
                 Get in Touch
               </h2>
-              <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed font-pally">
-                Want to chat? Just shoot me a dm{" "}
-                <Link
-                  href={DATA.contact.social.X.url}
-                  className="text-blue-500 hover:underline font-pally"
-                >
-                  with a direct question on 𝕏
-                </Link>{" "}
-                and I&apos;ll respond immediately I see it. <br />
-                📧 paulfranciz001@gmail.com <br />
+              <p className="mx-auto max-w-[500px] text-muted-foreground md:text-lg font-pally">
+                Have a project in mind or just want to chat? I&apos;d love to hear from you.
+              </p>
+
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                <CalButton />
                 <Link
                   href="https://wa.me/2347061188005"
-                  className="text-green-500 hover:underline font-pally"
                   target="_blank"
+                  className="inline-flex items-center justify-center px-8 py-3.5 text-base font-medium border-2 border-zinc-300 dark:border-zinc-600 text-zinc-900 dark:text-zinc-100 rounded-full hover:border-zinc-400 dark:hover:border-zinc-500 hover:bg-zinc-50 dark:hover:bg-zinc-800/50 transition-all duration-300 font-pally"
                 >
-                  💬 Chat on WhatsApp
+                  Chat on WhatsApp
+                </Link>
+              </div>
+
+              <p className="text-sm text-muted-foreground font-pally pt-2">
+                or email me at{" "}
+                <Link
+                  href="mailto:paul@paulfranciz.com"
+                  className="text-foreground hover:underline transition-colors"
+                >
+                  paul@paulfranciz.com
                 </Link>
               </p>
             </div>
