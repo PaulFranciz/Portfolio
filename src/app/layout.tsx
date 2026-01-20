@@ -5,6 +5,7 @@ import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { Inter as FontSans } from "next/font/google";
+import Script from "next/script";
 
 import "./globals.css";
 
@@ -114,6 +115,12 @@ export default function RootLayout({
             <Navbar />
           </TooltipProvider>
         </ThemeProvider>
+        <Script
+          defer
+          src="https://yoursiteanalytics.vercel.app/script.js"
+          data-website-id="31997a80-ba4f-4f83-831e-19a16ad99aa6"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
