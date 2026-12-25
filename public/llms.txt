@@ -1,19 +1,22 @@
 # Paul Francis
 
 ## Bio
-Paul Francis is a Software Engineer based in Calabar, Nigeria. He specializes in building fast, SEO-optimized, and scalable web applications using Next.js, TypeScript, and modern web technologies. He helps founders bring ideas to life.
+Paul Francis is the Lead Software Engineer at Rehabify, based in Calabar, Nigeria. He builds healthcare software that works when the network doesn't, using Next.js, TypeScript, Convex and Python.
 
 ## Skills
-- **Languages:** TypeScript, JavaScript, SQL
+- **Languages:** TypeScript, JavaScript, Python, SQL
 - **Frameworks:** Next.js, React, React Native
 - **Backend:** Convex, Clerk, Firebase, Node.js, SQL, Postgres, Supabase
 - **Styling:** TailwindCSS, Shadcn UI
-- **Tools:** Git, Docker, Figma
+- **AI and voice:** OpenAI, ElevenLabs, WhatsApp assistants
+- **3D and motion:** Three.js, MediaPipe, Blender
+- **Tools:** Git, Docker, Figma, Playwright, Vercel, Railway, Cloudflare
 
 ## Experience
-- **Circo Digital Academy:** Built a comprehensive ed-tech platform with video calls, streaming, and payments.
-- **Rehabify Health:** Led development of a physiotherapy platform connecting patients with professionals.
-- **Screenlify:** Currently building a digital signage and advertising platform.
+- **Rehabify (physioaroundme.com):** Physiotherapy platform for patients, physios, clinics and HMOs, with a WhatsApp assistant, an on-device camera coach and offline support. Case study: https://www.paulfranciz.com/work/rehabify
+- **Circo Digital Academy:** Built a comprehensive ed-tech platform with video calls, streaming, and payments. Case study: https://www.paulfranciz.com/work/circo
+- **Rehabify Learn (learn.physioaroundme.com):** Learning platform for physiotherapists and students, with simulated patients they speak to, courses, an AI tutor and exams. Case study: https://www.paulfranciz.com/work/rehabify-learn
+- **Jami, formerly Nextbud (myjami.app):** A personal local agent for people settling into a new city. Paul contributed to the core infrastructure and built the original landing page and admin dashboard.
 
 ## Contact
 - **Email:** paul@paulfranciz.com

@@ -1,4 +1,7 @@
 import { getBlogPosts } from "@/data/blog";
+import { CIRCO } from "@/data/circo";
+import { REHABIFY } from "@/data/rehabify";
+import { LEARN } from "@/data/rehabify-learn";
 import { DATA } from "@/data/resume";
 import { MetadataRoute } from "next";
 
@@ -11,6 +14,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             lastModified: new Date().toISOString(),
             changeFrequency: "weekly",
             priority: 1.0,
+        },
+        {
+            url: `${DATA.url}${REHABIFY.path}`,
+            lastModified: new Date().toISOString(),
+            changeFrequency: "monthly",
+            priority: 0.9,
+        },
+        {
+            url: `${DATA.url}${CIRCO.path}`,
+            lastModified: new Date().toISOString(),
+            changeFrequency: "monthly",
+            priority: 0.9,
+        },
+        {
+            url: `${DATA.url}${LEARN.path}`,
+            lastModified: new Date().toISOString(),
+            changeFrequency: "monthly",
+            priority: 0.9,
         },
         {
             url: `${DATA.url}/blog`,

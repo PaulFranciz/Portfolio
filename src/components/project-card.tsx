@@ -6,6 +6,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { LoopVideo } from "@/components/work/loop-video";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
@@ -48,17 +49,18 @@ export function ProjectCard({
     >
       <Link
         href={href || "#"}
+        aria-label={`Visit ${title}`}
         className={cn("block cursor-pointer", className)}
       >
         {video ? (
-          <video
+          <LoopVideo
             src={video}
-            autoPlay
-            loop
-            muted
-            playsInline
             poster={image}
-            className="pointer-events-none mx-auto h-40 w-full object-cover object-top" // needed because random black line at bottom of video
+            label={`${title} preview`}
+            width={500}
+            height={300}
+            controls="none"
+            className="pointer-events-none h-40 [&>video]:h-full [&>video]:object-cover [&>video]:object-top"
           />
         ) : (
           image && (

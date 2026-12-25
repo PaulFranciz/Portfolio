@@ -38,7 +38,7 @@ export default function LinkPreview({ href, children, className }: LinkPreviewPr
                                 />
                             </div>
                             <img
-                                src="/Paul-F.jpeg"
+                                src="/paul.webp"
                                 alt="Paul Francis"
                                 className="absolute -bottom-8 left-4 w-16 h-16 rounded-full border-4 border-white dark:border-zinc-900 object-cover z-10"
                             />

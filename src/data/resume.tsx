@@ -8,24 +8,31 @@ export const DATA = {
   location: "Calabar, Cross River State",
   locationLink: "https://maps.app.goo.gl/BgGw4aVoYwKjutUX6",
   description:
-    "Software Engineer. I love building things and helping founders bring ideas to life with fast, SEO-optimized builds. Very active on 𝕏.",
+    "Software engineer. I build healthcare software that works when the network doesn't.",
   summary:
-    "I transformed my tech journey by shifting from a developer mindset to a software engineer's perspective. This change unlocked a world beyond just coding; I now tackle complex challenges across the entire software lifecycle, architecting solutions, optimizing scalability, ensuring robust security, and crafting resilient infrastructures. It’s more than mastering frameworks; it’s about engineering impactful, end-to-end solutions that elevate user experiences and drive innovation. This evolution has empowered me to think not just in terms of tools, but in terms of crafting solutions that shape the future.",
-  avatarUrl: "/Paul-F.jpeg",
+    "I'm the lead software engineer at Rehabify, a physiotherapy platform with more than 500 people and over 200 completed sessions. Clinics now subscribe to it too. I work across the whole product, from the interface to the backend, payments and AI. I studied biochemistry, so building for healthcare feels like home.",
+  avatarUrl: "/paul.webp",
   skills: [
-    "Typescript",
-    "Next.js",
-    "React",
-    "Convex",
-    "Clerk",
-    "SQL & NoSQL Databases",
-    "Sanity",
-    "Redis",
-    "Docker",
-    "TailwindCSS",
-    "Git",
-    "Github",
-    "Figma",
+    {
+      area: "Frontend",
+      items: ["TypeScript", "Next.js", "React", "React Native", "Tailwind CSS", "Framer Motion"],
+    },
+    {
+      area: "Backend",
+      items: ["Convex", "Python", "Postgres", "Redis", "Clerk", "Paystack", "Sanity"],
+    },
+    {
+      area: "AI and voice",
+      items: ["OpenAI", "ElevenLabs", "WhatsApp assistants"],
+    },
+    {
+      area: "3D and motion",
+      items: ["Three.js", "MediaPipe", "Blender"],
+    },
+    {
+      area: "Shipping",
+      items: ["Vercel", "Railway", "Cloudflare", "Docker", "Playwright", "Git", "Figma"],
+    },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -63,6 +70,18 @@ export const DATA = {
   },
   work: [
     {
+      company: "RehabifyHealth",
+      badges: [],
+      href: "https://physioaroundme.com",
+      location: "Remote",
+      title: "Lead Software Engineer",
+      logoUrl: "/Rehabify.jpeg",
+      start: "August 2024",
+      end: "Present",
+      description:
+        "I lead engineering on Rehabify, a physiotherapy platform for patients, physiotherapists, clinics and HMOs. It runs on Next.js and Convex, with Clerk for sign-in and Paystack for payments. I've built a WhatsApp assistant that matches patients with a physiotherapist, a camera coach that counts exercise reps on the phone, and an offline mode for home visits with no signal.",
+    },
+    {
       company: "Circo Digital Academy",
       href: "https://www.circodigitalacademy.com",
       badges: ["Freelance"],
@@ -75,67 +94,44 @@ export const DATA = {
         "Built a comprehensive ed-tech platform using Next.js and Convex, featuring real-time video calls, livestreaming, Paystack payments, role-based access control, certificate generation, forums, and an in-app messaging system with offline detection.",
     },
     {
-      company: "Goshen",
-      href: "#",
-      badges: ["Freelance"],
-      location: "Remote",
-      title: "Software Engineer",
-      logoUrl: "/Goshen.jpeg",
-      start: "Dec 2025",
-      end: "Present",
-      description: "",
-    },
-    {
-      company: "Nextbud (Now Jami)",
-      href: "https://nextbudapp.com",
-      badges: [],
-      location: "Remote",
-      title: "Software Engineer",
-      logoUrl: "/Nextbud.jpg",
-      start: "Aug, 2024",
-      end: "Jan, 2025",
-      description:
-        "I spearheaded the development of the Landing page and the admin dashboard using Next.js, significantly improving data management efficiency by 40% through the implementation of real-time monitoring and updates. By collaborating closely with the design team to adhere to accessibility standards, I enhanced usability across diverse user groups, resulting in a 20% increase in user satisfaction. Additionally, I optimized the dashboard's performance through techniques such as lazy loading and code splitting, cutting initial load times by 50% to ensure a seamless and efficient user experience.",
-    },
-    {
       company: "Rehabify Learn",
       badges: [],
-      href: "https://www.rehabifylearn.com",
+      href: "https://learn.physioaroundme.com",
       location: "Remote",
       title: "Lead Software Engineer",
       logoUrl: "/Rehabify.jpeg",
       start: "May 2025",
       end: "Present",
       description:
-        `I led and built RehabifyLearn, a comprehensive learning management system using Next.js 15, React 19, and TypeScript that integrates Sanity CMS for content management, Clerk for authentication, and Paystack for secure payments, featuring a user-centric interface with custom dark mode using honeydew-tinted text, responsive design across all devices, modular course structure with real-time progress tracking, multimedia support, and optimized performance through server components.`,
+        "I led and built Rehabify Learn, first as a standalone Next.js and Sanity app and now as part of the main Rehabify platform. It teaches physiotherapists through video courses, exams, certificates and simulated patients they can talk to.",
     },
     {
-      company: "RehabifyHealth",
-      badges: [],
-      href: "https://www.rehabifyhealth.com",
+      company: "Goshen Physiotherapy",
+      href: "https://www.goshenphysiotherapyng.org",
+      badges: ["Freelance"],
       location: "Remote",
-      title: "CTO | Software Engineer",
-      logoUrl: "/Rehabify.jpeg",
-      start: "August 2024",
+      title: "Software Engineer",
+      logoUrl: "/goshen-logo.webp",
+      start: "Dec 2025",
       end: "Present",
       description:
-        "I led the design and optimization of reusable components and modular CSS frameworks, accelerating feature development by 30% and enhancing code maintainability. Working within a cross-functional team of eight developers and designers, I played a key role in architecting the application and integrating Firebase for backend services, which streamlined development processes and ensured robust scalability. Additionally, I collaborated closely with the design team to transform UX/UI mockups into dynamic, accessible, and mobile-responsive interfaces, creating a seamless and engaging user experience that laid the groundwork for the product's long-term success.",
+        "I built the clinic's website with Next.js. Patients can see the services, book an appointment and read the health blog.",
     },
     {
-      company: "Hogis Group",
-      href: "https://www.hogisluxurysuites.com",
-      badges: ["Freelance"],
-      location: "Santa Clara, CA",
+      company: "Jami (formerly Nextbud)",
+      href: "https://myjami.app",
+      badges: [],
+      location: "Remote",
       title: "Software Engineer",
-      logoUrl: "/Hogis-group.jpg",
-      start: "Freelance",
-      end: "August 2024",
+      logoUrl: "/jami.webp",
+      start: "Aug 2024",
+      end: "Jan 2025",
       description:
-        "Led the development of a comprehensive digital menu platform that seamlessly incorporated customer feedback mechanisms. Enhanced the user experience through custom motion design advertisements, which contributed significantly to business growth, achieving a 60% increase in sales revenue.",
+        "I contributed to the core infrastructure and led development of the original landing page and admin dashboard in Next.js. The dashboard showed live data as it changed. I worked with the design team on accessibility, and used lazy loading and code splitting to make it load faster.",
     },
     {
       company: "Circo Digital Academy",
-      href: "#",
+      href: "https://www.circodigitalacademy.com",
       badges: ["Contract"],
       location: "Calabar, Nigeria",
       title: "React Native Instructor",
@@ -159,140 +155,19 @@ export const DATA = {
       school: "University of Calabar",
       href: "https://unical.edu.ng",
       degree: "Bachelor's Degree of Biochemistry",
-      logoUrl: "/logo-wide.png",
+      logoUrl: "/unical.webp",
       start: "2019",
       end: "2024",
     },
   ],
   projects: [
     {
-      title: "Circo Digital Academy",
-      href: "https://www.circodigitalacademy.com",
-      dates: "Dec 22 2025 - Jan 09 2026",
-      active: true,
-      description:
-        "Developed a comprehensive ed-tech platform using Next.js and Convex, featuring real-time video calls, livestreaming, Paystack payments, role-based access control, certificate generation, forums, and an in-app messaging system with offline detection.",
-      technologies: [
-        "SaaS",
-        "NextJs",
-        "TypeScript",
-        "Convex (real-time backend)",
-        "Clerk",
-        "Sanity CMS",
-        "Stream Video SDK, Gumlet",
-        "Resend, React Email",
-        "ImageKit",
-        "Tailwind css",
-        "shadcn/ui, Radix UI, Tremor",
-        "Paystack",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://www.circodigitalacademy.com",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "https://res.cloudinary.com/dzrnkgvts/image/upload/v1767961040/circo-cover-image.webp",
-      video: "https://res.cloudinary.com/dzrnkgvts/video/upload/q_auto:good,f_auto,w_1280,h_720,br_1.5m/circo-demo.mp4",
-    },
-    {
-      title: "Rehabifyhealth",
-      href: "https://Rehabifyhealth.com",
-      dates: "Aug 2024 - Present",
-      active: true,
-      description:
-        "Connect with qualified physiotherapists for personalized care. Book online sessions, track your progress, and improve your health with expert guidance.",
-      technologies: [
-        "SaaS",
-        "NextJs",
-        "TypeScript",
-        "ConvexDB",
-        "Clerk",
-        "Cloudflare R2",
-        "Posthog",
-        "Zustand",
-        "Tailwind css",
-        "Shadcn UI",
-        "Radix",
-        "Paystack",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://Rehabifyhealth.com",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "https://res.cloudinary.com/dzrnkgvts/video/upload/q_auto,f_auto/v1765633499/rehabifyhealth_online-video-cutter.com_w0mzve.mp4",
-    },
-    {
-      title: "Urban Vogue - E-commerce Platform",
-      href: "https://urban-vogue-psi.vercel.app/",
-      dates: "June 2025 - Present",
-      active: true,
-      description:
-        `A comprehensive e-commerce platform for clothing and accessories.`,
-      technologies: [
-        "Next.js",
-        "Sanity CMS",
-        "Clerk",
-        "PayStack",
-        "Typescript",
-        "TailwindCSS",
-        "Shadcn UI",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://urban-vogue-psi.vercel.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        // {
-        //   type: "Source",
-        //   href: "https://github.com/PaulFranciz/Rehabify-Learn.git",
-        //   icon: <Icons.github className="size-3" />,
-        // },
-      ],
-      image: "https://res.cloudinary.com/dzrnkgvts/image/upload/v1750873440/localhost_3000__Nest_Hub_Max_43_tm8xy0.webp",
-      video:
-        "https://res.cloudinary.com/dzrnkgvts/video/upload/q_auto,f_auto/v1765633548/Screen_Recording_2025-12-13_at_2.41.45_PM_envjwf.mp4",
-    },
-    {
-      title: "Nextbud (Now Jami)",
-      href: "https://nextbudapp.com",
-      dates: "June 2023 - Present",
-      active: true,
-      description:
-        "Connecting African immigrants in a new country to fellow Africans and Local African-Owned businesses.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "Redux",
-        "TailwindCSS",
-        "Firebase",
-        "Shadcn UI",
-        "SaaS",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://nextbudapp.com",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video:
-        "https://portfolio-video-demo.netlify.app/videos/Nextbud-vid.mp4",
-    },
-    {
       title: "Goshen Physiotherapy",
       href: "https://www.goshenphysiotherapyng.org",
       dates: "December 2025 - Present",
       active: true,
       description:
-        "A comprehensive digital platform for Goshen Physiotherapy, designed to streamline patient engagement and service delivery. Features include appointment scheduling, detailed service catalogs, and an informative health blog, all wrapped in a modern, responsive design for an optimal user experience.",
+        "A website for a physiotherapy clinic. Patients can see the services, book an appointment and read the health blog.",
       technologies: [
         "Next.js",
         "TypeScript",
@@ -307,123 +182,51 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
-      video: "https://res.cloudinary.com/dzrnkgvts/video/upload/q_auto,f_auto/v1765635263/Goshen_t4kumd.mov",
+      image:
+        "https://res.cloudinary.com/dzrnkgvts/video/upload/so_0.5,w_960,q_auto,f_auto/v1765635263/Goshen_t4kumd.jpg",
+      video:
+        "https://res.cloudinary.com/dzrnkgvts/video/upload/q_auto,f_mp4,w_960,c_limit/v1765635263/Goshen_t4kumd.mp4",
     },
     {
-      title: "Rehabify Learn - Interactive Rehabilitation Education Platform",
-      href: "https://www.rehabifylearn.com",
-      dates: "May 2025 - Present",
+      title: "Jami (formerly Nextbud)",
+      href: "https://myjami.app",
+      dates: "Aug 2024 - Jan 2025",
       active: true,
       description:
-        `A comprehensive learning platform for rehabilitation professionals. Access courses, interactive exercises, and certification programs designed to enhance rehabilitation knowledge and techniques.`,
+        "A personal local agent for people settling into a new city. Tell Jami what you need and it finds trusted local help, jobs, places and people. I contributed to the core infrastructure.",
       technologies: [
         "Next.js",
-        "Sanity CMS",
-        "Clerk",
-        "PayStack",
         "Typescript",
+        "Redux",
         "TailwindCSS",
+        "Firebase",
         "Shadcn UI",
+        "SaaS",
       ],
       links: [
         {
           type: "Website",
-          href: "https://www.rehabifylearn.com",
+          href: "https://myjami.app",
           icon: <Icons.globe className="size-3" />,
         },
-        // {
-        //   type: "Source",
-        //   href: "https://github.com/PaulFranciz/Rehabify-Learn.git",
-        //   icon: <Icons.github className="size-3" />,
-        // },
       ],
-      image: "https://rehabifylearn.com/image/og-image.webp",
+      image:
+        "https://res.cloudinary.com/dubeogufg/video/upload/so_3.9,q_auto,f_jpg/v1798241085/portfolio/jami/jami-landing-2026.jpg",
       video:
-        "",
-    },
-
-    {
-      title: "Hogis OrderNow - Online Food Ordering & Delivery",
-      href: "https://hogis-group-order-now.vercel.app",
-      dates: "Jan 2025 - Present",
-      active: true,
-      description:
-        `Order delicious food from Hogis branches in Calabar. Easy online ordering, fast delivery, and multiple restaurant options from the premier hospitality group.`,
-      technologies: [
-        "Next.js",
-        "Convex",
-        "Clerk",
-        "Typescript",
-        "TailwindCSS",
-        "Shadcn UI",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://hogis-group-order-now.vercel.app",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/PaulFranciz/Hogis-Group-OrderNow.git",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "https://res.cloudinary.com/diaknp7in/image/upload/v1744036785/ChatGPT_Image_Apr_7_2025_02_02_25_PM_zcmnux.png",
-      video:
-        "",
+        "https://res.cloudinary.com/dubeogufg/video/upload/v1798241085/portfolio/jami/jami-landing-2026.mp4",
     },
   ],
   hackathons: [
-    {
-      title: "Screenlify",
-      dates: "Currently Working On",
-      location: "",
-      description:
-        "A comprehensive digital signage and advertising platform built with Next.js, TypeScript, and Convex. Features a Player app for displaying dynamic content on screens, a Web Admin dashboard for managing campaigns, venues, and analytics, real-time content synchronization, proof-of-play tracking, and Cloudflare R2 integration for media storage. The platform enables businesses to manage targeted advertising across multiple screen locations.",
-      image:
-        "",
-      links: [
-        {
-          title: "Screenlify",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://screenlify-web-marketing.vercel.app/",
-        },
-      ],
-    },
-    {
-      title: "Team Lead at Rehabify",
-      dates: "Leadership and Team Collaboration",
-      location: "Remote",
-      description:
-        "Focused on clear communication and planning to ensure project success.",
-      icon: "public",
-      image:
-        "/Rehabify.jpeg",
-      links: [],
-    },
     {
       title: "Cowrywise Campus Ambassador",
       dates: "Community Engagement",
       location: "Calabar, Nigeria",
       description:
-        "Enlightened students about financial literacy and digital financial solutions.",
+        "I introduced students to financial literacy and digital finance tools.",
       image:
         "/cowrywise.png",
       mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
       links: [],
     },
-    {
-      title: "Ai Codelabs 2.0 @ DevFest Calabar 24",
-      dates: "Conference Participation",
-      location: "Youreka Hub, State Housing Estate, Calabar,",
-      description:
-        "Attended DevFest (Ai Codelabs 2.0 @ DevFest Calabar 24) to stay on the cutting edge of technologies like AI and blockchain.",
-      image:
-        "/DF24-Logo-Lockup_xeJa5Hb.webp",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [],
-    }
   ]
 } as const;

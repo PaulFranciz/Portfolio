@@ -17,7 +17,7 @@ const fontSans = FontSans({
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
   title: {
-    default: DATA.name,
+    default: `${DATA.name} | Lead Software Engineer`,
     template: `%s | ${DATA.name}`,
   },
   description: DATA.description,
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: DATA.avatarUrl,
+        url: "/share.jpg",
         width: 1200,
         height: 630,
         alt: DATA.name,
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     title: `${DATA.name}`,
     card: "summary_large_image",
     creator: "@Paul_Franciz",
-    images: [DATA.avatarUrl],
+    images: ["/share.jpg"],
   },
   verification: {
     google: "",
@@ -90,10 +90,11 @@ export default function RootLayout({
       DATA.contact.social.GitHub.url,
       DATA.contact.social.LinkedIn.url,
     ],
-    jobTitle: "Software Engineer",
+    jobTitle: "Lead Software Engineer",
     worksFor: {
       "@type": "Organization",
-      name: "Freelance",
+      name: "Rehabify",
+      url: "https://physioaroundme.com",
     },
   };
 

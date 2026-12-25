@@ -5,28 +5,32 @@ import { ProjectCard } from "@/components/project-card";
 import { ResumeCard } from "@/components/resume-card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
+import { REHABIFY } from "@/data/rehabify";
 import { DATA } from "@/data/resume";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import CalButton from "@/components/cal-button";
-import LinkPreview from "@/components/link-preview";
+import { FeaturedWork } from "@/components/work/featured-work";
 
 const BLUR_FADE_DELAY = 0.04;
 
 export default function Page() {
   return (
     <main className="flex flex-col min-h-[100dvh] space-y-10">
+      <link rel="preload" as="image" href={REHABIFY.media.coach.poster} fetchPriority="high" />
       <section id="hero">
         <div className="mx-auto w-full max-w-2xl space-y-8">
           <div className="gap-2 flex justify-between">
             <div className="flex-col flex flex-1 space-y-1.5">
               <BlurFadeText
+                as="h1"
                 delay={BLUR_FADE_DELAY}
                 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-sans"
                 yOffset={8}
                 text={`Hi, I'm ${DATA.name.split(" ")[0]} 👋`}
               />
               <BlurFadeText
+                as="p"
                 className="max-w-[600px] md:text-xl font-pally"
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
@@ -51,6 +55,16 @@ export default function Page() {
           </Markdown>
         </BlurFade>
       </section>
+      <section id="featured">
+        <div className="flex flex-col gap-y-3">
+          <BlurFade delay={BLUR_FADE_DELAY * 5}>
+            <h2 className="text-xl font-bold font-sans">Featured Work</h2>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 6}>
+            <FeaturedWork />
+          </BlurFade>
+        </div>
+      </section>
       <section id="work">
         <div className="flex min-h-0 flex-col gap-y-3">
           <BlurFade delay={BLUR_FADE_DELAY * 5}>
@@ -58,7 +72,7 @@ export default function Page() {
           </BlurFade>
           {DATA.work.map((work, id) => (
             <BlurFade
-              key={work.company}
+              key={work.company + work.title}
               delay={BLUR_FADE_DELAY * 6 + id * 0.05}
             >
               <ResumeCard
@@ -104,13 +118,26 @@ export default function Page() {
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
             <h2 className="text-xl font-bold font-sans">Skills</h2>
           </BlurFade>
-          <div className="flex flex-wrap gap-1">
-            {DATA.skills.map((skill, id) => (
-              <BlurFade key={skill} delay={BLUR_FADE_DELAY * 10 + id * 0.05}>
-                <Badge key={skill}>{skill}</Badge>
+          <dl className="divide-y divide-border">
+            {DATA.skills.map((group, id) => (
+              <BlurFade
+                key={group.area}
+                delay={BLUR_FADE_DELAY * 10 + id * 0.05}
+                className="flex flex-col gap-2 py-3 sm:flex-row sm:gap-4"
+              >
+                <dt className="shrink-0 font-pally text-sm text-muted-foreground sm:w-28">
+                  {group.area}
+                </dt>
+                <dd className="flex flex-wrap gap-1">
+                  {group.items.map((skill) => (
+                    <Badge key={skill} variant="secondary" className="font-pally">
+                      {skill}
+                    </Badge>
+                  ))}
+                </dd>
               </BlurFade>
             ))}
-          </div>
+          </dl>
         </div>
       </section>
       <section id="projects">
@@ -119,15 +146,13 @@ export default function Page() {
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
                 <div className="inline-block rounded-lg bg-foreground text-background px-3 py-1 text-sm font-pally">
-                  My Projects
+                  More Projects
                 </div>
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-sans">
-                  Check out my latest work
+                  Other things I&apos;ve worked on
                 </h2>
                 <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed font-pally">
-                  I&apos;ve worked on a variety of projects, from simple
-                  websites to complex web applications. Here are a few of my
-                  favorites.
+                  A clinic&apos;s website and an app for people new to a city.
                 </p>
               </div>
             </div>
@@ -160,20 +185,11 @@ export default function Page() {
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
                 <div className="inline-block rounded-lg bg-foreground text-background px-3 py-1 text-sm font-pally">
-                  Beyond Projects
+                  Community
                 </div>
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-sans">
-                  &ldquo;Great ads don&apos;t interrupt—they captivate.&rdquo;
+                  Beyond code
                 </h2>
-                <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed font-pally">
-                  Beyond code, I&apos;m also a{" "}
-                  <LinkPreview
-                    href="https://media.paulfranciz.com/"
-                    className="inline-flex items-center px-3 py-1 text-sm font-medium bg-[#f5f5dc] dark:bg-[#e8e4d4] text-zinc-900 rounded-full hover:bg-[#eaeacc] dark:hover:bg-[#dcd8c8] transition-all duration-300"
-                  >
-                    Creative Media Buyer
-                  </LinkPreview>
-                </p>
               </div>
             </div>
           </BlurFade>
