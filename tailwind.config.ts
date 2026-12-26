@@ -64,6 +64,10 @@ const config = {
         sm: "calc(var(--radius) - 4px)",
       },
       keyframes: {
+        "blur-fade": {
+          from: { opacity: "0", filter: "blur(6px)", transform: "translateY(8px)" },
+          to: { opacity: "1", filter: "none", transform: "none" },
+        },
         "accordion-down": {
           from: { height: "0" },
           to: { height: "var(--radix-accordion-content-height)" },
@@ -74,6 +78,7 @@ const config = {
         },
       },
       animation: {
+        "blur-fade": "blur-fade 0.4s ease-out both",
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },

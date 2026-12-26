@@ -226,3 +226,9 @@ h6 {
   font-size: 18px;
   letter-spacing: 0.045em;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-blur-fade {
+    animation: none;
+  }
+}
