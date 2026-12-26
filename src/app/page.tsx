@@ -1,3 +1,4 @@
+import { CommunityGallery } from "@/components/community-gallery";
 import { HackathonCard } from "@/components/hackathon-card";
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
@@ -7,7 +8,6 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { REHABIFY } from "@/data/rehabify";
 import { DATA } from "@/data/resume";
-import Image from "next/image";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import CalButton from "@/components/cal-button";
@@ -180,7 +180,7 @@ export default function Page() {
         </div>
       </section>
       <section id="hackathons">
-        <div className="space-y-12 w-full py-12">
+        <div className="space-y-12 w-full pt-12">
           <BlurFade delay={BLUR_FADE_DELAY * 13}>
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
@@ -188,33 +188,13 @@ export default function Page() {
                   Community
                 </div>
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-sans">
-                  Beyond code
+                  Sharing what I know
                 </h2>
               </div>
             </div>
           </BlurFade>
           <BlurFade delay={BLUR_FADE_DELAY * 14}>
-            <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10">
-              {DATA.community.map((item) => (
-                <li key={item.title}>
-                  <Image
-                    src={item.image}
-                    alt={item.alt}
-                    width={720}
-                    height={720}
-                    unoptimized
-                    className="aspect-square w-full rounded-xl border object-cover"
-                  />
-                  <h3 className="mt-3 text-base font-semibold leading-tight font-sans">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1 text-xs text-muted-foreground font-pally">{item.dates}</p>
-                  <p className="mt-2 text-sm text-muted-foreground font-pally">
-                    {item.description}
-                  </p>
-                </li>
-              ))}
-            </ul>
+            <CommunityGallery items={DATA.community} />
           </BlurFade>
           <BlurFade delay={BLUR_FADE_DELAY * 14}>
             <ul className="mb-4 ml-4 divide-y divide-dashed border-l">
@@ -238,7 +218,7 @@ export default function Page() {
         </div>
       </section>
       <section id="contact">
-        <div className="grid items-center justify-center gap-4 px-4 text-center md:px-6 w-full py-12">
+        <div className="grid items-center justify-center gap-4 px-4 text-center md:px-6 w-full pt-4 pb-12">
           <BlurFade delay={BLUR_FADE_DELAY * 16}>
             <div className="space-y-6">
               <div className="inline-block rounded-lg bg-foreground text-background px-3 py-1 text-sm font-pally">

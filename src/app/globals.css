@@ -232,3 +232,15 @@ h6 {
     animation: none;
   }
 }
+
+/* Photos glide between the carousel and the grid; the dock stays on top. */
+.gallery-switch .site-dock {
+  view-transition-name: site-dock;
+}
+.gallery-switch::view-transition-group(*) {
+  animation-duration: 450ms;
+  animation-timing-function: cubic-bezier(0.3, 0, 0.1, 1);
+}
+.gallery-switch::view-transition-group(site-dock) {
+  z-index: 10;
+}

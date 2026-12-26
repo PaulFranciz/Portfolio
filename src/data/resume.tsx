@@ -106,18 +106,6 @@ export const DATA = {
         "I led and built Rehabify Learn, first as a standalone Next.js and Sanity app and now as part of the main Rehabify platform. It teaches physiotherapists through video courses, exams, certificates and simulated patients they can talk to.",
     },
     {
-      company: "Goshen Physiotherapy",
-      href: "https://www.goshenphysiotherapyng.org",
-      badges: ["Freelance"],
-      location: "Remote",
-      title: "Software Engineer",
-      logoUrl: "/goshen-logo.webp",
-      start: "Dec 2025",
-      end: "Apr 2026",
-      description:
-        "I built the clinic's website with Next.js. Patients can see the services, book an appointment and read the health blog.",
-    },
-    {
       company: "Jami (formerly Nextbud)",
       href: "https://myjami.app",
       badges: [],
@@ -128,6 +116,18 @@ export const DATA = {
       end: "Jan 2025",
       description:
         "I contributed to the core infrastructure and led development of the original landing page and admin dashboard in Next.js. The dashboard showed live data as it changed. I worked with the design team on accessibility, and used lazy loading and code splitting to make it load faster.",
+    },
+    {
+      company: "Goshen Physiotherapy",
+      href: "https://www.goshenphysiotherapyng.org",
+      badges: ["Freelance"],
+      location: "Remote",
+      title: "Software Engineer",
+      logoUrl: "/goshen-logo.webp",
+      start: "Dec 2025",
+      end: "Apr 2026",
+      description:
+        "I built the clinic's website with Next.js. Patients can see the services, book an appointment and read the health blog.",
     },
     {
       company: "Circo Digital Academy",
@@ -162,32 +162,6 @@ export const DATA = {
   ],
   projects: [
     {
-      title: "Goshen Physiotherapy",
-      href: "https://www.goshenphysiotherapyng.org",
-      dates: "Dec 2025 - Apr 2026",
-      active: true,
-      description:
-        "A website for a physiotherapy clinic. Patients can see the services, book an appointment and read the health blog.",
-      technologies: [
-        "Next.js",
-        "TypeScript",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Framer Motion",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://www.goshenphysiotherapyng.org",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image:
-        "https://res.cloudinary.com/dzrnkgvts/video/upload/so_0.5,w_960,q_auto,f_auto/v1765635263/Goshen_t4kumd.jpg",
-      video:
-        "https://res.cloudinary.com/dzrnkgvts/video/upload/q_auto,f_mp4,w_960,c_limit/v1765635263/Goshen_t4kumd.mp4",
-    },
-    {
       title: "Jami (formerly Nextbud)",
       href: "https://myjami.app",
       dates: "Aug 2024 - Jan 2025",
@@ -214,6 +188,32 @@ export const DATA = {
         "https://res.cloudinary.com/dubeogufg/video/upload/so_3.9,q_auto,f_jpg/v1798241085/portfolio/jami/jami-landing-2026.jpg",
       video:
         "https://res.cloudinary.com/dubeogufg/video/upload/v1798241085/portfolio/jami/jami-landing-2026.mp4",
+    },
+    {
+      title: "Goshen Physiotherapy",
+      href: "https://www.goshenphysiotherapyng.org",
+      dates: "Dec 2025 - Apr 2026",
+      active: true,
+      description:
+        "A website for a physiotherapy clinic. Patients can see the services, book an appointment and read the health blog.",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "Shadcn UI",
+        "Framer Motion",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://www.goshenphysiotherapyng.org",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image:
+        "https://res.cloudinary.com/dzrnkgvts/video/upload/so_0.5,w_960,q_auto,f_auto/v1765635263/Goshen_t4kumd.jpg",
+      video:
+        "https://res.cloudinary.com/dzrnkgvts/video/upload/q_auto,f_mp4,w_960,c_limit/v1765635263/Goshen_t4kumd.mp4",
     },
   ],
   community: [
