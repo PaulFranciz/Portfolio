@@ -113,7 +113,7 @@ export const DATA = {
       title: "Software Engineer",
       logoUrl: "/goshen-logo.webp",
       start: "Dec 2025",
-      end: "Present",
+      end: "Apr 2026",
       description:
         "I built the clinic's website with Next.js. Patients can see the services, book an appointment and read the health blog.",
     },
@@ -164,7 +164,7 @@ export const DATA = {
     {
       title: "Goshen Physiotherapy",
       href: "https://www.goshenphysiotherapyng.org",
-      dates: "December 2025 - Present",
+      dates: "Dec 2025 - Apr 2026",
       active: true,
       description:
         "A website for a physiotherapy clinic. Patients can see the services, book an appointment and read the health blog.",
@@ -214,6 +214,36 @@ export const DATA = {
         "https://res.cloudinary.com/dubeogufg/video/upload/so_3.9,q_auto,f_jpg/v1798241085/portfolio/jami/jami-landing-2026.jpg",
       video:
         "https://res.cloudinary.com/dubeogufg/video/upload/v1798241085/portfolio/jami/jami-landing-2026.mp4",
+    },
+  ],
+  community: [
+    {
+      title: "Teaching React Native",
+      dates: "Summer 2025",
+      description: "I taught mobile development in person at Circo Digital Academy.",
+      image: "/community/teaching.webp",
+      alt: "Paul pointing at code on a screen while teaching a React Native class",
+    },
+    {
+      title: "Hackathon judge",
+      dates: "November 2025",
+      description: "I was one of the judges at the Circo Digital Academy Hackathon.",
+      image: "/community/hackathon-judge.webp",
+      alt: "Paul and another man presenting a certificate to a hackathon participant",
+    },
+    {
+      title: "Orange Internship judge",
+      dates: "August 2026",
+      description: "I was one of four judges at Circo's Product Demo Day for its July interns.",
+      image: "/community/demo-day-judge.webp",
+      alt: "Circo's Product Demo Day poster showing its four judges, including Paul Francis",
+    },
+    {
+      title: "Tech Conference Calabar",
+      dates: "Calabar, Nigeria",
+      description: "I joined other builders at the city's tech conference.",
+      image: "/community/tech-conference.webp",
+      alt: "Paul in a Nigeria football shirt in front of the conference backdrop",
     },
   ],
   hackathons: [

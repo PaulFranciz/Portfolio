@@ -7,6 +7,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { REHABIFY } from "@/data/rehabify";
 import { DATA } from "@/data/resume";
+import Image from "next/image";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import CalButton from "@/components/cal-button";
@@ -191,6 +192,29 @@ export default function Page() {
                 </h2>
               </div>
             </div>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 14}>
+            <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10">
+              {DATA.community.map((item) => (
+                <li key={item.title}>
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    width={720}
+                    height={720}
+                    unoptimized
+                    className="aspect-square w-full rounded-xl border object-cover"
+                  />
+                  <h3 className="mt-3 text-base font-semibold leading-tight font-sans">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1 text-xs text-muted-foreground font-pally">{item.dates}</p>
+                  <p className="mt-2 text-sm text-muted-foreground font-pally">
+                    {item.description}
+                  </p>
+                </li>
+              ))}
+            </ul>
           </BlurFade>
           <BlurFade delay={BLUR_FADE_DELAY * 14}>
             <ul className="mb-4 ml-4 divide-y divide-dashed border-l">
