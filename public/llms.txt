@@ -14,7 +14,7 @@ Paul Francis is the Lead Software Engineer at Rehabify, based in Calabar, Nigeri
 
 ## Experience
 - **Rehabify (physioaroundme.com):** Physiotherapy platform for patients, physios, clinics and HMOs, with a WhatsApp assistant, an on-device camera coach, an AI scribe for clinical notes and offline support. Case study: https://www.paulfranciz.com/work/rehabify
-- **Circo Digital Academy:** Built a comprehensive ed-tech platform with video calls, streaming, and payments. Case study: https://www.paulfranciz.com/work/circo
+- **Circo Digital Academy:** Built the school's online platform in 19 days, with courses, video calls, livestreams and payments. Case study: https://www.paulfranciz.com/work/circo
 - **Rehabify Learn (learn.physioaroundme.com):** Learning platform for physiotherapists and students, with simulated patients they speak to, courses, an AI tutor and exams. Case study: https://www.paulfranciz.com/work/rehabify-learn
 - **Jami, formerly Nextbud (myjami.app):** A personal local agent for people settling into a new city. Paul contributed to the core infrastructure and built the original landing page and admin dashboard.
 

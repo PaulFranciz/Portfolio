@@ -23,8 +23,6 @@ export const CIRCO = {
   facts: [
     { value: "19 days", label: "from start to finish" },
     { value: "3", label: "ways to learn: in person, live or alone" },
-    { value: "3", label: "lessons to try on the home page" },
-    { value: "12", label: "characters to check a certificate" },
   ],
   more: [
     {

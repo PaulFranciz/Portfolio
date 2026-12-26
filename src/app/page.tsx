@@ -12,6 +12,7 @@ import Link from "next/link";
 import Markdown from "react-markdown";
 import CalButton from "@/components/cal-button";
 import { FeaturedWork } from "@/components/work/featured-work";
+import { Testimonials } from "@/components/testimonials";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -65,6 +66,7 @@ export default function Page() {
           </BlurFade>
         </div>
       </section>
+      <Testimonials />
       <section id="work">
         <div className="flex min-h-0 flex-col gap-y-3">
           <BlurFade delay={BLUR_FADE_DELAY * 5}>

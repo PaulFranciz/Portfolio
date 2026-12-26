@@ -8,9 +8,9 @@ export const DATA = {
   location: "Calabar, Cross River State",
   locationLink: "https://maps.app.goo.gl/BgGw4aVoYwKjutUX6",
   description:
-    "Software engineer. I build healthcare software that works when the network doesn't.",
+    "Lead software engineer. I build healthcare software that works when the network doesn't.",
   summary:
-    "I'm the lead software engineer at Rehabify, a physiotherapy platform with more than 500 people and over 200 completed sessions. Clinics now subscribe to it too. I work across the whole product, from the interface to the backend, payments and AI. I studied biochemistry, so building for healthcare feels like home.",
+    "I lead engineering at Rehabify, a physiotherapy platform with more than 500 people and over 200 completed sessions. Clinics now subscribe to it too. I work across the whole product, from the interface to the backend, payments and AI. I studied biochemistry, so building for healthcare feels like home.",
   avatarUrl: "/paul.webp",
   skills: [
     {
@@ -91,7 +91,7 @@ export const DATA = {
       start: "Dec 2025",
       end: "Jan 2026",
       description:
-        "Built a comprehensive ed-tech platform using Next.js and Convex, featuring real-time video calls, livestreaming, Paystack payments, role-based access control, certificate generation, forums, and an in-app messaging system with offline detection.",
+        "I built the school's platform in 19 days with Next.js and Convex. Students take courses, book video calls, join livestreams and pay through Paystack. It also has forums, messaging that notices when someone goes offline, and certificates anyone can check.",
     },
     {
       company: "Rehabify Learn",
@@ -139,7 +139,7 @@ export const DATA = {
       start: "June 2025",
       end: "Aug. 2025",
       description:
-        "Delivered comprehensive React Native training to aspiring mobile developers, covering core concepts including component architecture, state management, navigation, and native module integration. Designed and implemented hands-on curriculum with real-world projects, enabling students to build production-ready cross-platform mobile applications. Mentored students through the complete app development lifecycle from ideation to deployment.",
+        "I taught React Native to people learning to build mobile apps: components, state, navigation and native modules. I planned the lessons around real projects and helped students take an app from idea to launch.",
     },
   ],
   education: [
