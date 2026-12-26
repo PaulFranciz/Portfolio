@@ -10,11 +10,11 @@ export const LEARN = {
   dates: "May 2025 - Present",
   ogImage: `${CLOUD}/so_12/c_crop,w_596,h_313,x_0,y_145/c_scale,w_1200,q_auto,f_jpg/v1798240754/portfolio/rehabify/learn-adebayo.jpg`,
   media: {
-    tunde: loop("v1798237567", "learn-simulation", 13),
-    adebayo: loop("v1798240754", "learn-adebayo", 14),
-    okonkwo: loop("v1798240756", "learn-okonkwo", 8),
-    daughter: loop("v1798240755", "learn-daughter", 10.5),
-    tutor: loop("v1798240764", "learn-tutor", 11.5),
+    tunde: { ...loop("v1798244051", "learn-simulation-sound", 13), sound: true },
+    adebayo: { ...loop("v1798244051", "learn-adebayo-sound", 14), sound: true },
+    okonkwo: { ...loop("v1798244051", "learn-okonkwo-sound", 8), sound: true },
+    daughter: { ...loop("v1798244050", "learn-daughter-sound", 10.5), sound: true },
+    tutor: { ...loop("v1798244059", "learn-tutor-sound", 13.5), sound: true },
     debrief: loop("v1798240754", "learn-debrief", 1),
   },
   facts: [

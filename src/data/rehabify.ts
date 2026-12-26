@@ -20,11 +20,13 @@ export const REHABIFY = {
     poster: `${CLOUD}/so_65,w_1280,q_auto,f_auto/Rehabify_Launch_Film_16x9_t6cbda.jpg`,
   },
   media: {
-    coach: loop("v1798237564", "camera-coach", 7.5),
-    joy: loop("v1798237565", "joy-care-check", 1),
-    learn: loop("v1798237567", "learn-simulation", 13),
+    squat: { ...loop("v1798245190", "mini-squat-3d-sound", 7.3), sound: true },
+    scribe: { ...loop("v1798244052", "scribe-sound", 15), sound: true },
+    coach: { ...loop("v1798244051", "camera-coach-sound", 7.5), sound: true },
+    joy: { ...loop("v1798244051", "joy-care-check-sound", 1), sound: true },
+    learn: { ...loop("v1798244051", "learn-simulation-sound", 13), sound: true },
     hmo: loop("v1798240424", "hmo-portal", 4),
-    offline: loop("v1798237569", "offline-sync", 12),
+    offline: { ...loop("v1798244053", "offline-sync-sound", 12), sound: true },
   },
   facts: [
     { value: "500+", label: "people using Rehabify" },
@@ -33,11 +35,6 @@ export const REHABIFY = {
     { value: "<24 hrs", label: "usual time to a match" },
   ],
   more: [
-    {
-      name: "Notes that write themselves",
-      detail:
-        "With the patient's consent, Scribe listens to the session and drafts the clinical note and care plan. The physio checks and signs. In pilot.",
-    },
     {
       name: "Safer home visits",
       detail:
@@ -79,6 +76,11 @@ export const REHABIFY = {
       name: "Joy",
       detail:
         "A Python service on Railway with Postgres and Redis, connected to WhatsApp. It answers in text or voice notes.",
+    },
+    {
+      name: "Scribe",
+      detail:
+        "OpenAI for live transcription and the draft. My own checks then drop any measurement that doesn't fit the clinical catalogue.",
     },
     {
       name: "Motion",

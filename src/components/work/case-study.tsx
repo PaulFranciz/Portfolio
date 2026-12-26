@@ -97,12 +97,12 @@ export function CaseStudyIntro({
     <>
       <Link
         href="/"
-        className="inline-flex min-h-11 items-center gap-1.5 font-pally text-sm text-muted-foreground transition-colors hover:text-foreground"
+        className="-mt-4 inline-flex min-h-11 items-center gap-1.5 font-pally text-sm text-muted-foreground transition-colors hover:text-foreground"
       >
         <ArrowLeftIcon className="size-4" />
         Home
       </Link>
-      <h1 className="mt-6 font-sans text-4xl tracking-tighter sm:text-6xl">{title}</h1>
+      <h1 className="mt-3 sm:mt-6 font-sans text-4xl tracking-tighter sm:text-6xl">{title}</h1>
       <p className="mt-4 max-w-lg text-pretty font-pally text-lg sm:text-xl">{tagline}</p>
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 font-pally text-sm text-muted-foreground">
         <span>{role}</span>

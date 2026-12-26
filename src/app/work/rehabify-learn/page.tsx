@@ -76,11 +76,6 @@ export default function RehabifyLearnCaseStudy() {
   return (
     <main className="space-y-24 pb-16 sm:space-y-32">
       <link rel="preload" as="image" href={LEARN.media.adebayo.poster} fetchPriority="high" />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-
       <header>
         <BlurFade>
           <CaseStudyIntro
@@ -293,6 +288,10 @@ export default function RehabifyLearnCaseStudy() {
           </a>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </main>
   );
 }

@@ -53,11 +53,6 @@ export default function CircoCaseStudy() {
   return (
     <main className="space-y-24 pb-16 sm:space-y-32">
       <link rel="preload" as="image" href={CIRCO.media.tour.poster} fetchPriority="high" />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-
       <header>
         <BlurFade>
           <CaseStudyIntro
@@ -212,6 +207,10 @@ export default function CircoCaseStudy() {
           </a>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </main>
   );
 }

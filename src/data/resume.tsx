@@ -79,7 +79,7 @@ export const DATA = {
       start: "August 2024",
       end: "Present",
       description:
-        "I lead engineering on Rehabify, a physiotherapy platform for patients, physiotherapists, clinics and HMOs. It runs on Next.js and Convex, with Clerk for sign-in and Paystack for payments. I've built a WhatsApp assistant that matches patients with a physiotherapist, a camera coach that counts exercise reps on the phone, and an offline mode for home visits with no signal.",
+        "I lead engineering on Rehabify, a physiotherapy platform for patients, physiotherapists, clinics and HMOs. It runs on Next.js and Convex, with Clerk for sign-in and Paystack for payments. I've built a WhatsApp assistant that matches patients with a physiotherapist, a camera coach that counts exercise reps on the phone, a scribe that drafts clinical notes from the conversation, and an offline mode for home visits with no signal.",
     },
     {
       company: "Circo Digital Academy",

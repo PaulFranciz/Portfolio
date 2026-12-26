@@ -54,11 +54,6 @@ export default function RehabifyCaseStudy() {
   return (
     <main className="space-y-24 pb-16 sm:space-y-32">
       <link rel="preload" as="image" href={REHABIFY.media.coach.poster} fetchPriority="high" />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-
       <header>
         <BlurFade>
           <CaseStudyIntro
@@ -107,13 +102,40 @@ export default function RehabifyCaseStudy() {
         <Facts items={REHABIFY.facts} />
       </section>
 
+      <section className={`grid items-center gap-10 sm:grid-cols-2 lg:gap-16 ${WIDE}`}>
+        <div>
+          <Heading>Turn the exercise round and look again</Heading>
+          <Copy>
+            <p>
+              A printed sheet shows one angle. A video shows the angle someone chose. Rehabify has
+              78 exercises in 3D, so patients can turn the figure, slow it down and follow a voice
+              guide.
+            </p>
+            <p>
+              It has to work on mobile data, so each one downloads as a small 3D file instead of a
+              video. The glute bridge is about 600 KB.
+            </p>
+          </Copy>
+        </div>
+        <figure>
+          <LoopVideo
+            {...REHABIFY.media.squat}
+            label="A 3D figure in scrubs does a mini squat while someone turns the view to the other side and back"
+            width={512}
+            height={496}
+            controls="below"
+            className="rounded-2xl border"
+          />
+          <Caption>The real 3D player, from Rehabify&apos;s home page.</Caption>
+        </figure>
+      </section>
+
       <section>
         <Heading>A coach that runs on the phone</Heading>
         <Copy>
           <p>
-            Rehabify has 78 exercises in 3D, so patients can see each movement properly. The
-            camera coach needed a definition of a good rep, and I realised it already existed: the
-            animation. In the browser, the app plays the 3D clip on a hidden copy of the
+            The camera coach needed a definition of a good rep, and I realised it already existed:
+            the 3D animation. In the browser, the app plays the 3D clip on a hidden copy of the
             character, measures its joints the way the camera measures yours, and compares the
             two.
           </p>
@@ -149,8 +171,8 @@ export default function RehabifyCaseStudy() {
             <LoopVideo
               {...REHABIFY.media.joy}
               label="Joy introduces herself as Rehabify's AI guide and says she is not a physiotherapist or a doctor"
-              width={390}
-              height={844}
+              width={460}
+              height={992}
               controls="below"
               className="rounded-[2rem] border"
             />
@@ -209,6 +231,44 @@ export default function RehabifyCaseStudy() {
             The HMO portal, shown with a demo organisation and made-up data.
           </Caption>
         </figure>
+      </section>
+
+      <section className={`grid items-center gap-10 sm:grid-cols-2 lg:gap-20 ${WIDE}`}>
+        <figure className="order-last mx-auto w-full max-w-[19rem] sm:order-first">
+          <LoopVideo
+            {...REHABIFY.media.scribe}
+            label="Rehabify Scribe writes down a video call as the physio and patient talk, then drafts the clinical note with the pain score and knee movement it heard"
+            width={634}
+            height={1296}
+            controls="below"
+            className="rounded-[2rem] border"
+          />
+          <Caption>A real run of Scribe with a test patient and recorded voices.</Caption>
+        </figure>
+        <div>
+          <Heading>Scribe writes the note. The physio signs it.</Heading>
+          <Copy>
+            <p>
+              Notes eat into a physio&apos;s day. With the patient&apos;s consent, Rehabify Scribe
+              listens to a visit or video call and writes down who said what. Then it drafts the
+              note, the home exercises and the care plan.
+            </p>
+            <p>
+              A wrong note is worse than no note, so Scribe isn&apos;t allowed to guess. If the pain
+              score never came up, the note says &ldquo;Not stated&rdquo;. It never offers its own
+              diagnosis, and anything that sounds urgent goes to the top.
+            </p>
+            <p>
+              Names are removed before the AI writes, the audio isn&apos;t kept, and nothing reaches
+              the patient until the physio approves it.
+            </p>
+            <p>
+              Testing it with a full session showed me it was losing the first few seconds while
+              the live connection opened. Now that opening is recorded separately and added back.
+              Scribe is in pilot.
+            </p>
+          </Copy>
+        </div>
       </section>
 
       <section>
@@ -347,6 +407,10 @@ export default function RehabifyCaseStudy() {
           </a>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </main>
   );
 }
