@@ -12,7 +12,7 @@ export const DATA = {
   summary:
     "I lead engineering at Rehabify, a physiotherapy platform with more than 500 people and over 200 completed sessions. Clinics now subscribe to it too. I work across the whole product, from the interface to the backend, payments and AI. I studied biochemistry, so building for healthcare feels like home.",
   availability: "Based in Calabar, Nigeria (UTC+1). Open to remote roles.",
-  cvUrl: "/paul-francis-cv.pdf",
+  cvUrl: "/cv",
   avatarUrl: "/paul.webp",
   skills: [
     {

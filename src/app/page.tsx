@@ -39,13 +39,12 @@ export default function Page() {
               <BlurFade delay={BLUR_FADE_DELAY * 2}>
                 <p className="pt-1 text-sm text-muted-foreground font-pally">
                   {DATA.availability}{" "}
-                  <a
+                  <Link
                     href={DATA.cvUrl}
-                    target="_blank"
                     className="whitespace-nowrap text-foreground underline underline-offset-4"
                   >
                     See my CV
-                  </a>
+                  </Link>
                 </p>
               </BlurFade>
             </div>
