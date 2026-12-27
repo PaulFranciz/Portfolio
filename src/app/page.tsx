@@ -36,6 +36,18 @@ export default function Page() {
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
+              <BlurFade delay={BLUR_FADE_DELAY * 2}>
+                <p className="pt-1 text-sm text-muted-foreground font-pally">
+                  {DATA.availability}{" "}
+                  <a
+                    href={DATA.cvUrl}
+                    target="_blank"
+                    className="whitespace-nowrap text-foreground underline underline-offset-4"
+                  >
+                    See my CV
+                  </a>
+                </p>
+              </BlurFade>
             </div>
             <BlurFade delay={BLUR_FADE_DELAY}>
               <Avatar className="size-28 border">

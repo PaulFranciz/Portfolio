@@ -15,14 +15,14 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Mary Akinwola",
     role: "CEO and co-founder, Rehabify",
     photo: `${PHOTO}/v1792946835/Mary_Akinwola_sjvv0a.jpg`,
-    likes: "Mary loves the automated HMO checks, the 3D exercises and the camera coach.",
+    likes: "Mary singles out the automated HMO checks, the 3D exercise library and the camera coach that guides patients at home.",
   },
   {
     name: "Ademola Abass",
     role: "CTO and co-founder, Rehabify",
     photo: `${PHOTO}/v1792946835/Abass_Ademola_gvqglh.jpg`,
     likes:
-      "Ademola loves Rehabify Scribe, the clinic outreach and the simulated patients for students.",
+      "Ademola singles out Rehabify Scribe for clinical notes, the clinic outreach and the simulated patients that students practise on.",
   },
   {
     name: "Lawrence Johnson",

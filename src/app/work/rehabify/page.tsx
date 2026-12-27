@@ -102,6 +102,11 @@ export default function RehabifyCaseStudy() {
         <Facts items={REHABIFY.facts} />
       </section>
 
+      <section>
+        <Heading>Privacy and clinical safety</Heading>
+        <FeatureGrid items={REHABIFY.safety} />
+      </section>
+
       <section className={`grid items-center gap-10 sm:grid-cols-2 lg:gap-16 ${WIDE}`}>
         <div>
           <Heading>Turn the exercise round and look again</Heading>

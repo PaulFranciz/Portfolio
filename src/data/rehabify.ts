@@ -13,7 +13,7 @@ export const REHABIFY = {
   summary:
     "A physiotherapy platform for patients, physios, clinics and HMOs. It starts with a WhatsApp chat, coaches exercises through the phone camera, and keeps working when the network drops.",
   url: "https://physioaroundme.com",
-  dates: "Aug 2024 - Present",
+  dates: "Aug 2023 - Present",
   ogImage: `${CLOUD}/so_7.5,c_fill,w_1200,h_630,q_auto,f_jpg/v1798237564/portfolio/rehabify/camera-coach.jpg`,
   film: {
     src: `${CLOUD}/Rehabify_Launch_Film_16x9_t6cbda.mp4`,
@@ -33,6 +33,38 @@ export const REHABIFY = {
     { value: "200+", label: "sessions completed" },
     { value: "78", label: "exercises built in 3D" },
     { value: "<24 hrs", label: "usual time to a match" },
+  ],
+  safety: [
+    {
+      name: "Video stays on the phone",
+      detail:
+        "The camera coach tracks movement on the device. Only the rep count, scores and a stick figure are sent.",
+    },
+    {
+      name: "Names come out first",
+      detail:
+        "Scribe removes names before the AI writes a note, and the audio isn't kept.",
+    },
+    {
+      name: "A physio has the last word",
+      detail:
+        "AI drafts the note, the exercises and the care plan. Nothing reaches the patient until the physio approves it.",
+    },
+    {
+      name: "Rules decide, not AI",
+      detail:
+        "For insurers, a rules engine picks the level of care and records why. Anything unclear goes to a physio.",
+    },
+    {
+      name: "Insurers see totals, not people",
+      detail:
+        "They never see one member's answers, and any figure about fewer than 10 people is hidden.",
+    },
+    {
+      name: "Built around Nigeria's data law",
+      detail:
+        "I'm Rehabify's Data Protection Officer under the Nigeria Data Protection Act. I built the tools to record consent, export a person's data and erase it.",
+    },
   ],
   more: [
     {

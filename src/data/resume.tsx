@@ -11,6 +11,8 @@ export const DATA = {
     "Lead software engineer. I build healthcare software that works when the network doesn't.",
   summary:
     "I lead engineering at Rehabify, a physiotherapy platform with more than 500 people and over 200 completed sessions. Clinics now subscribe to it too. I work across the whole product, from the interface to the backend, payments and AI. I studied biochemistry, so building for healthcare feels like home.",
+  availability: "Based in Calabar, Nigeria (UTC+1). Open to remote roles.",
+  cvUrl: "/paul-francis-cv.pdf",
   avatarUrl: "/paul.webp",
   skills: [
     {
@@ -19,7 +21,7 @@ export const DATA = {
     },
     {
       area: "Backend",
-      items: ["Convex", "Python", "Postgres", "Redis", "Clerk", "Paystack", "Sanity"],
+      items: ["Node.js", "Convex", "Python", "Postgres", "Redis", "Clerk", "Paystack", "Sanity"],
     },
     {
       area: "AI and voice",
@@ -76,22 +78,10 @@ export const DATA = {
       location: "Remote",
       title: "Lead Software Engineer",
       logoUrl: "/Rehabify.jpeg",
-      start: "August 2024",
+      start: "August 2023",
       end: "Present",
       description:
         "I lead engineering on Rehabify, a physiotherapy platform for patients, physiotherapists, clinics and HMOs. It runs on Next.js and Convex, with Clerk for sign-in and Paystack for payments. I've built a WhatsApp assistant that matches patients with a physiotherapist, a camera coach that counts exercise reps on the phone, a scribe that drafts clinical notes from the conversation, and an offline mode for home visits with no signal.",
-    },
-    {
-      company: "Circo Digital Academy",
-      href: "https://www.circodigitalacademy.com",
-      badges: ["Freelance"],
-      location: "Calabar, Nigeria",
-      title: "Software Engineer",
-      logoUrl: "/circo.jpeg",
-      start: "Dec 2025",
-      end: "Jan 2026",
-      description:
-        "I built the school's platform in 19 days with Next.js and Convex. Students take courses, book video calls, join livestreams and pay through Paystack. It also has forums, messaging that notices when someone goes offline, and certificates anyone can check.",
     },
     {
       company: "Rehabify Learn",
@@ -104,6 +94,18 @@ export const DATA = {
       end: "Present",
       description:
         "I led and built Rehabify Learn, first as a standalone Next.js and Sanity app and now as part of the main Rehabify platform. It teaches physiotherapists through video courses, exams, certificates and simulated patients they can talk to.",
+    },
+    {
+      company: "Circo Digital Academy",
+      href: "https://www.circodigitalacademy.com",
+      badges: ["Freelance"],
+      location: "Calabar, Nigeria",
+      title: "Software Engineer",
+      logoUrl: "/circo.jpeg",
+      start: "Dec 2025",
+      end: "Jan 2026",
+      description:
+        "I built the school's platform in 19 days with Next.js and Convex. Students take courses, book video calls, join livestreams and pay through Paystack. It also has forums, messaging that notices when someone goes offline, and certificates anyone can check.",
     },
     {
       company: "Jami (formerly Nextbud)",

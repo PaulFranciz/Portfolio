@@ -9,7 +9,7 @@ export function Testimonials() {
 
   return (
     <section id="testimonials">
-      <h2 className="text-xl font-bold font-sans">What the founders like most</h2>
+      <h2 className="text-xl font-bold font-sans">What the founders value most</h2>
       <div className="mt-6 space-y-10">
         {shown.map((person) => (
           <figure key={person.name}>

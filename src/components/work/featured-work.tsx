@@ -12,14 +12,14 @@ const WORK = [
     label: "Rehabify's camera coach counting sit-to-stand reps on a 3D figure",
   },
   {
-    ...CIRCO,
-    media: CIRCO.media.tour,
-    label: "A tour of the Circo Digital Academy platform",
-  },
-  {
     ...LEARN,
     media: LEARN.media.adebayo,
     label: "A student speaking to a simulated patient in Rehabify Learn",
+  },
+  {
+    ...CIRCO,
+    media: CIRCO.media.tour,
+    label: "A tour of the Circo Digital Academy platform",
   },
 ];
 
