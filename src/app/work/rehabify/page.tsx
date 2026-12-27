@@ -92,6 +92,10 @@ export default function RehabifyCaseStudy() {
             hurts. She matches you with a licensed physiotherapist, and your plan, exercises
             and check-ins stay with you after the visit.
           </p>
+          <p>
+            I started building in August 2023. An early version ran from 2025, and the full launch
+            was in November 2026.
+          </p>
         </Copy>
         <MyPart>
           I lead the engineering: the web app, the backend, Joy and the motion work. The
